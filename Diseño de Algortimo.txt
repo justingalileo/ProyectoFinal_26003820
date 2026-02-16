@@ -1,0 +1,18 @@
+1. Inicio
+2. Definición de precio base
+3. Definición de porcentajes.
+4. Solicitar datos al usuario.
+	4.1 Solicitar nombre
+	4.2 Preguntar si está casado.
+		4.2.1 Si esta casado solicitar edad del cónyuge.
+	4.3 Preguntar si tiene hijos
+		4.3.1 Si tiene hijos preguntar cuantos.
+		4.3.2. Si no tiene hijos agregar 0
+5. Calcular recargos
+	5.1. Por edad.
+	5.2. Si esta casado.
+	5.3 Cantidad de hijos
+11. Cálculo final.
+12. Dar cotización.
+
+ 

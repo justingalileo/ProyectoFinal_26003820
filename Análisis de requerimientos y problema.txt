@@ -1,0 +1,17 @@
+Análisis de requerimientos
+
+
+Problema
+
+El proceso para el registro de cotizaciones es manual, lo que limita el ingreso a 50 cotizaciones al día y, que su entrega, se retrase. Del mismo modo, la empresa puede estar perdiendo una cantidas grande de posibles clientes.
+
+
+Casos para cambiar el valor de la cotización
+
+Se aplicará una serie de recargos en función de la edad de los asegurdos sobre el precio base Q.2000. Siendo los siguientes:
+
+1. El recargo del 10% corresponderá si el asegurado tiene de 18 a 24 años.
+2. El recargo del 20% corresponderá si el asegurado tiene de 25 a 49 años.
+3. El recargo del 30% corresponderá si el asegurado tiene 50 años o más.
+4. Los recargos se aplicarán individualmente.
+5. El recargo por hijo será del 20% independientemente de la edad.
